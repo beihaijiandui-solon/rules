@@ -73,5 +73,12 @@
       "DOMAIN-SUFFIX,xboxab.net",
       "DOMAIN-SUFFIX,xboxservice.com"
     ]
-  }
+  },
+  "ads_exclude": [
+    "DOMAIN,safebrowsing.googleapis.com",
+    "DOMAIN,safebrowsing.googleapis-cn.com",
+    "DOMAIN,safebrowsing.urlsec.qq.com",
+    "DOMAIN,token.safebrowsing.apple",
+    "DOMAIN-SUFFIX,nbcuni.com"
+  ]
 }

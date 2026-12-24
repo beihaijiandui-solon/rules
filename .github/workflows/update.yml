@@ -1,0 +1,37 @@
+name: 更新规则
+
+on:
+  schedule:
+    - cron: "23 19 * * *" # 北京时间每天 03:23
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: update-rules
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: 拉取官方规则并提交
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # 提交更新后的规则
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true # zizmor: ignore[artipacked] 最后一步要推送，且不上传构建产物
+      - name: 生成规则
+        run: python3 build.py
+      - name: 有变化时提交
+        run: |
+          git add geoip geosite
+          if git diff --cached --quiet; then
+            echo "官方规则没有变化"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update rules from upstream"
+          git push
