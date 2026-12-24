@@ -13,3 +13,11 @@ Clash/mihomo 规则集（.mrs，behavior: domain）。
 重新生成 Apple Intelligence：`mihomo convert-ruleset domain text apple/AppleIntelligence.domain.txt apple/AppleIntelligence.mrs`
 
 订阅链接：https://raw.githubusercontent.com/beihaijiandui-solon/rules/main/apple/AppleIntelligence.mrs
+
+## Loon IP 规则（`loon/geoip/`）
+
+由 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)（GPL-3.0）的 geoip 文本规则转换，与 Clash 使用的 `geoip/*.mrs` 同源，每条都带 `no-resolve`。
+
+- 文件：`ad`、`ai`、`apple`、`cn`、`facebook`、`google`、`netflix`、`private`、`telegram`、`twitter`
+- 订阅链接：`https://raw.githubusercontent.com/beihaijiandui-solon/rules/main/loon/geoip/<名称>.list`
+- 更新内容：运行 `python3 loon/build_geoip.py` 后提交
