@@ -1,0 +1,4 @@
+# 企业微信 / 腾讯文档的监控上报，用 REJECT-DROP 静默丢弃。排在广告规则集之前。
+DOMAIN,h.trace.qq.com
+DOMAIN-SUFFIX,beacon.qq.com
+DOMAIN-SUFFIX,rumt-zh.com

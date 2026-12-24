@@ -1,0 +1,4 @@
+# Bilibili P2P / 冗余上传，拒绝。排在 bilibili 规则集之前。
+DOMAIN-SUFFIX,mcdn.bilivideo.cn
+DOMAIN-SUFFIX,szbdyd.com
+DOMAIN-SUFFIX,p2p.bilivideo.com

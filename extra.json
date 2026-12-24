@@ -1,0 +1,77 @@
+{
+  "geoip": {
+    "facebook": [
+      "IP-CIDR,52.58.209.134/32,no-resolve",
+      "IP-CIDR,54.93.124.31/32,no-resolve"
+    ]
+  },
+  "geosite": {
+    "facebook": [
+      "DOMAIN-SUFFIX,accountkit.com",
+      "DOMAIN-SUFFIX,facebookconnect.com",
+      "DOMAIN-SUFFIX,fbmessenger.com",
+      "DOMAIN-SUFFIX,m.me",
+      "DOMAIN-SUFFIX,messenger.com",
+      "DOMAIN-SUFFIX,meta.com",
+      "DOMAIN-SUFFIX,ocul.us",
+      "DOMAIN-SUFFIX,oculus.com",
+      "DOMAIN-SUFFIX,oculuscdn.com",
+      "DOMAIN-SUFFIX,oculusvr.com"
+    ],
+    "instagram": [
+      "DOMAIN-SUFFIX,instagr.am"
+    ],
+    "telegram": [
+      "DOMAIN-SUFFIX,legra.ph",
+      "DOMAIN-SUFFIX,stel.com",
+      "DOMAIN-SUFFIX,telegramdownload.com"
+    ],
+    "twitter": [
+      "DOMAIN-SUFFIX,twimg.co",
+      "DOMAIN-SUFFIX,twimg.org"
+    ],
+    "whatsapp": [
+      "DOMAIN-SUFFIX,whatsapp.biz"
+    ],
+    "netflix": [
+      "DOMAIN-SUFFIX,netflix.com.au",
+      "DOMAIN-SUFFIX,netflixstudios.com"
+    ],
+    "tiktok": [
+      "DOMAIN-SUFFIX,bytegecko-i18n.com",
+      "DOMAIN-SUFFIX,byteintlapi.com",
+      "DOMAIN-SUFFIX,byteoversea.com",
+      "DOMAIN-SUFFIX,capcut.com",
+      "DOMAIN-SUFFIX,capcutapi.com",
+      "DOMAIN-SUFFIX,capcutapi.us",
+      "DOMAIN-SUFFIX,capcutstatic.com",
+      "DOMAIN-SUFFIX,ibytedtos.com",
+      "DOMAIN-SUFFIX,ibyteimg.com",
+      "DOMAIN-SUFFIX,ipstatp.com",
+      "DOMAIN-SUFFIX,isnssdk.com",
+      "DOMAIN-SUFFIX,sgpstatp.com",
+      "DOMAIN-SUFFIX,tiktokmusic.app",
+      "DOMAIN-SUFFIX,ttwebview.com"
+    ],
+    "amazon": [
+      "DOMAIN-SUFFIX,aiv-delivery.net"
+    ],
+    "microsoft": [
+      "DOMAIN-SUFFIX,acompli.net",
+      "DOMAIN-SUFFIX,azure-apim.net",
+      "DOMAIN-SUFFIX,clipchamp.com",
+      "DOMAIN-SUFFIX,e-msedge.net",
+      "DOMAIN-SUFFIX,lync.com",
+      "DOMAIN-SUFFIX,microsoftonline-p.net",
+      "DOMAIN-SUFFIX,microsoftusercontent.com",
+      "DOMAIN-SUFFIX,msappproxy.net",
+      "DOMAIN-SUFFIX,msauthimages.net",
+      "DOMAIN-SUFFIX,msftidentity.com",
+      "DOMAIN-SUFFIX,onmicrosoft.com",
+      "DOMAIN-SUFFIX,outlookmobile.com",
+      "DOMAIN-SUFFIX,skypeforbusiness.com",
+      "DOMAIN-SUFFIX,xboxab.net",
+      "DOMAIN-SUFFIX,xboxservice.com"
+    ]
+  }
+}
