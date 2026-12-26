@@ -965,6 +965,7 @@ DOMAIN,ad.k.21cn.com
 DOMAIN,ad.life.360.cn
 DOMAIN,ad.maoyan.com
 DOMAIN,ad.mobile.youku.com
+DOMAIN,ad.nbxskeji.com
 DOMAIN,ad.partner.gifshow.com
 DOMAIN,ad.period-calendar.com
 DOMAIN,ad.player.baidu.com
@@ -1303,11 +1304,13 @@ DOMAIN,c.bing.com
 DOMAIN,c.clarity.ms
 DOMAIN,c.etoolads.cn
 DOMAIN,c.evidon.com
+DOMAIN,c.gdt.qq.com
 DOMAIN,c.gj.qq.com
 DOMAIN,c.kuaiduizuoye.com
 DOMAIN,c.sayhi.360.cn
 DOMAIN,c1wx.lianwangtech.com
 DOMAIN,c2.gdt.qq.com
+DOMAIN,c3.gdt.qq.com
 DOMAIN,canvas-cdn.gdt.qq.com
 DOMAIN,catalog.fjwhcbsh.com
 DOMAIN,cbjs.baidu.com
@@ -1771,6 +1774,7 @@ DOMAIN,recmd-cmp.hismarttv.com
 DOMAIN,recommend-drcn.hms.dbankcloud.cn
 DOMAIN,regist.fotoable.com
 DOMAIN,report.dxunion.cn
+DOMAIN,report.shunchangzhixing.com
 DOMAIN,report.tencentmusic.com
 DOMAIN,report.tv.kohesport.qq.com
 DOMAIN,res.hubcloud.com.cn
@@ -1813,6 +1817,7 @@ DOMAIN,saxysec.com
 DOMAIN,scs.openspeech.cn
 DOMAIN,sdapprecv.app.cntvwb.cn
 DOMAIN,sdk-ab-config.qquanquan.com
+DOMAIN,sdk-adx.shanghailingye.cn
 DOMAIN,sdk-cache.video.ptqy.gitv.tv
 DOMAIN,sdk-track.66mobi.com
 DOMAIN,sdk.1rtb.net
@@ -1837,6 +1842,7 @@ DOMAIN,sdkconfig.ad.intl.xiaomi.com
 DOMAIN,sdkconfig.ad.xiaomi.com
 DOMAIN,sdkconfig.play.aiseet.atianqi.com
 DOMAIN,sdkconfig.video.qq.com
+DOMAIN,sdkg.fancyapi.com
 DOMAIN,sdklog.zhangyuyidong.cn
 DOMAIN,sdkoptedge.chinanetcenter.com
 DOMAIN,sdkreport.e.qq.com
@@ -1854,6 +1860,7 @@ DOMAIN,service.changhong.upgrade2.huan.tv
 DOMAIN,service.vmos.cn
 DOMAIN,sf16-static.i18n-pglstatp.com
 DOMAIN,sf3-fe-tos.pglstatp-toutiao.com
+DOMAIN,sf6-fe-tos.pglstatp-toutiao.com
 DOMAIN,shihuo-new.log.shihuocdn.cn
 DOMAIN,shihuo.log.shihuocdn.cn
 DOMAIN,shouji.sogou.com
@@ -1877,6 +1884,7 @@ DOMAIN,stat.dongqiudi.com
 DOMAIN,stat.y.qq.com
 DOMAIN,static-s.iqiyi.com
 DOMAIN,static.ads-twitter.com
+DOMAIN,static.fancyapi.com
 DOMAIN,statichf.shihuocdn.cn
 DOMAIN,statics.woozooo.com
 DOMAIN,stats.wp.com
@@ -1919,6 +1927,7 @@ DOMAIN,tj.b.qq.com
 DOMAIN,tj.video.qq.com
 DOMAIN,tk.anythinktech.com
 DOMAIN,tk.statisticslinks.com
+DOMAIN,tm.sigmob.cn
 DOMAIN,tmead.y.qq.com
 DOMAIN,tmeadcomm.y.qq.com
 DOMAIN,tmfmazu-wangka.m.qq.com
@@ -1963,6 +1972,7 @@ DOMAIN,tracking.intl.miui.com
 DOMAIN,tracking.miui.com
 DOMAIN,tracking.rus.miui.com
 DOMAIN,tracklog.58.com
+DOMAIN,tstatic.66mobi.com
 DOMAIN,tuiguang.meitu.com
 DOMAIN,tunion-api.m.taobao.com
 DOMAIN,tvapp.hpplay.cn
@@ -1980,6 +1990,7 @@ DOMAIN,udcm.yahoo.com
 DOMAIN,uedas.qidian.com
 DOMAIN,uhabo.com
 DOMAIN,ulog-sdk.gifshow.com
+DOMAIN,ulog-sdk.ksapisrv.com
 DOMAIN,ulogjs.gifshow.com
 DOMAIN,ulogs.umeng.com
 DOMAIN,ulogs.umengcloud.com
@@ -1988,6 +1999,7 @@ DOMAIN,umengjmacs.m.taobao.com
 DOMAIN,umini.shujupie.com
 DOMAIN,union-mlog.bigda.com
 DOMAIN,union-record.oss-cn-zhangjiakou.aliyuncs.com
+DOMAIN,union.eff.qq.com
 DOMAIN,union.macoms.la
 DOMAIN,unityads.unity3d.com
 DOMAIN,upc.zztfly.com
@@ -2003,6 +2015,7 @@ DOMAIN,utoken.umeng.com
 DOMAIN,v.110route.cn
 DOMAIN,v.adintl.cn
 DOMAIN,v.adx.hubcloud.com.cn
+DOMAIN,v.gdt.qq.com
 DOMAIN,v1-ad.video.yximgs.com
 DOMAIN,v1.log.moji.com
 DOMAIN,v2-ad.video.yximgs.com
@@ -2012,6 +2025,7 @@ DOMAIN,v2.reachmax.cn
 DOMAIN,v2mi.gdt.qq.com
 DOMAIN,v3-ad.video.yximgs.com
 DOMAIN,v3.gdt.qq.com
+DOMAIN,v3mi.gdt.qq.com
 DOMAIN,vcardsdkservice.vivo.com.cn
 DOMAIN,vd6.l.qq.com
 DOMAIN,vdapprecv.app.cntvwb.cn
@@ -4418,6 +4432,7 @@ DOMAIN-SUFFIX,fadrvppkhuhdhs.com
 DOMAIN-SUFFIX,fagmiethe.com
 DOMAIN-SUFFIX,falsehood67.top
 DOMAIN-SUFFIX,fan-yong.com
+DOMAIN-SUFFIX,fancyapi.com
 DOMAIN-SUFFIX,fanyi100.com.cn
 DOMAIN-SUFFIX,faoda4xd2.com
 DOMAIN-SUFFIX,farm-cn.plista.com
